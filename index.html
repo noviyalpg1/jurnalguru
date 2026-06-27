@@ -321,40 +321,40 @@
             <textarea id="input-deskripsi-kegiatan" required rows="5" placeholder="Tuliskan secara lengkap rangkuman aktivitas pembelajaran dari pendahuluan, inti, hingga penutup..." class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition duration-200"></textarea>
           </div>
 
-          <!-- Strategi Pembelajaran (Checkbox Grid) -->
+          <!-- Strategi Pembelajaran (Radio Grid - Single Select) -->
           <div class="mt-4 bg-slate-50 p-4 rounded-xl border border-slate-100">
-            <h4 class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-3">Strategi / Model Pembelajaran Terapan (Multi-select)</h4>
+            <h4 class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-3">Strategi / Model Pembelajaran Terapan (Pilih salah satu) <span class="text-red-500">*</span></h4>
             <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
               <label class="flex items-center gap-2 bg-white p-3 rounded-lg border border-slate-200 hover:border-blue-300 transition cursor-pointer text-xs font-semibold">
-                <input type="checkbox" name="strategi" value="Project-Based Learning (PBL)" class="w-4 h-4 text-blue-600 rounded">
+                <input type="radio" name="strategi" value="Project-Based Learning (PBL)" class="w-4 h-4 text-blue-600 focus:ring-blue-500">
                 <span>Project-Based (PBL)</span>
               </label>
               <label class="flex items-center gap-2 bg-white p-3 rounded-lg border border-slate-200 hover:border-blue-300 transition cursor-pointer text-xs font-semibold">
-                <input type="checkbox" name="strategi" value="Problem-Based Learning" class="w-4 h-4 text-blue-600 rounded">
+                <input type="radio" name="strategi" value="Problem-Based Learning" class="w-4 h-4 text-blue-600 focus:ring-blue-500">
                 <span>Problem-Based</span>
               </label>
               <label class="flex items-center gap-2 bg-white p-3 rounded-lg border border-slate-200 hover:border-blue-300 transition cursor-pointer text-xs font-semibold">
-                <input type="checkbox" name="strategi" value="Inquiry-Based Learning" class="w-4 h-4 text-blue-600 rounded">
+                <input type="radio" name="strategi" value="Inquiry-Based Learning" class="w-4 h-4 text-blue-600 focus:ring-blue-500">
                 <span>Inquiry-Based</span>
               </label>
               <label class="flex items-center gap-2 bg-white p-3 rounded-lg border border-slate-200 hover:border-blue-300 transition cursor-pointer text-xs font-semibold">
-                <input type="checkbox" name="strategi" value="Case-Based Learning" class="w-4 h-4 text-blue-600 rounded">
+                <input type="radio" name="strategi" value="Case-Based Learning" class="w-4 h-4 text-blue-600 focus:ring-blue-500">
                 <span>Case-Based</span>
               </label>
               <label class="flex items-center gap-2 bg-white p-3 rounded-lg border border-slate-200 hover:border-blue-300 transition cursor-pointer text-xs font-semibold">
-                <input type="checkbox" name="strategi" value="Flipped Classroom" class="w-4 h-4 text-blue-600 rounded">
+                <input type="radio" name="strategi" value="Flipped Classroom" class="w-4 h-4 text-blue-600 focus:ring-blue-500">
                 <span>Flipped Classroom</span>
               </label>
               <label class="flex items-center gap-2 bg-white p-3 rounded-lg border border-slate-200 hover:border-blue-300 transition cursor-pointer text-xs font-semibold">
-                <input type="checkbox" name="strategi" value="Station Rotation" class="w-4 h-4 text-blue-600 rounded">
+                <input type="radio" name="strategi" value="Station Rotation" class="w-4 h-4 text-blue-600 focus:ring-blue-500">
                 <span>Station Rotation</span>
               </label>
               <label class="flex items-center gap-2 bg-white p-3 rounded-lg border border-slate-200 hover:border-blue-300 transition cursor-pointer text-xs font-semibold">
-                <input type="checkbox" name="strategi" value="Cooperative Learning" class="w-4 h-4 text-blue-600 rounded">
+                <input type="radio" name="strategi" value="Cooperative Learning" class="w-4 h-4 text-blue-600 focus:ring-blue-500">
                 <span>Cooperative Learning</span>
               </label>
               <label class="flex items-center gap-2 bg-white p-3 rounded-lg border border-slate-200 hover:border-blue-300 transition cursor-pointer text-xs font-semibold">
-                <input type="checkbox" name="strategi" value="Discovery Learning" class="w-4 h-4 text-blue-600 rounded">
+                <input type="radio" name="strategi" value="Discovery Learning" class="w-4 h-4 text-blue-600 focus:ring-blue-500">
                 <span>Discovery Learning</span>
               </label>
             </div>
@@ -572,7 +572,7 @@
           tujuan: "Siswa mampu merumuskan nilai suku ke-n pada barisan aritmatika.",
           materi: "Barisan dan Deret Aritmatika",
           deskripsiKegiatan: "Membuka kelas dengan salam dan memeriksa kesiapan belajar siswa. Kegiatan dilanjutkan dengan diskusi kelompok memecahkan teka-teki pola bilangan pada modul halaman 42. Siswa secara mandiri merumuskan barisan pola bilangan tersebut dan kelas ditutup dengan doa bersama.",
-          strategi: ["Problem-Based Learning", "Cooperative Learning"],
+          strategi: ["Problem-Based Learning"],
           jumlahSiswa: 36,
           absensi: [
             { nama: "Aris Setiawan", status: "Sakit" }
@@ -590,7 +590,7 @@
           tujuan: "Siswa mampu membuat program percabangan bersarang (Nested-If).",
           materi: "Percabangan Kondisional Kompleks",
           deskripsiKegiatan: "Guru mereview materi percabangan tunggal pertemuan minggu lalu. Kemudian siswa diajak melakukan praktik mandiri di laboratorium komputer untuk membuat aplikasi simulasi penentuan Indeks Prestasi Kumulatif (IPK) bersarang. Diakhiri dengan evaluasi hasil praktikum serta penyampaian instruksi tugas rumah.",
-          strategi: ["Project-Based Learning (PBL)", "Discovery Learning"],
+          strategi: ["Project-Based Learning (PBL)"],
           jumlahSiswa: 32,
           absensi: [
             { nama: "Fitri Astuti", status: "Izin" },
@@ -797,20 +797,15 @@
     function handleFormSubmit(e) {
       e.preventDefault();
 
-      // Collect Strategi Pembelajaran (Multi-select)
-      const strategiChecked = [];
-      const checkboxes = document.getElementsByName('strategi');
-      checkboxes.forEach(cb => {
-        if (cb.checked) {
-          strategiChecked.push(cb.value);
-        }
-      });
-
-      // Validasi Minimal Satu Strategi Terpilih
-      if (strategiChecked.length === 0) {
-        showToast("Formulir Belum Lengkap", "Harap pilih minimal satu strategi pembelajaran.", "warn");
+      // Collect Strategi Pembelajaran (Single-select radio)
+      const selectedRadio = document.querySelector('input[name="strategi"]:checked');
+      if (!selectedRadio) {
+        showToast("Formulir Belum Lengkap", "Harap pilih salah satu strategi pembelajaran.", "warn");
         return;
       }
+      
+      // Simpan sebagai array berskala tunggal agar kompatibel dengan layout list dan chart
+      const strategiChecked = [selectedRadio.value];
 
       // Collect Absensi
       const dataAbsensi = getAbsenDataFromForm();
@@ -859,6 +854,10 @@
       document.getElementById('absen-rows-container').innerHTML = "";
       document.getElementById('absen-empty-state').classList.remove('hidden');
 
+      // Reset radio buttons
+      const radios = document.getElementsByName('strategi');
+      radios.forEach(rb => rb.checked = false);
+
       // Set input tanggal ke hari ini secara default
       const today = new Date().toISOString().split('T')[0];
       document.getElementById('input-tanggal').value = today;
@@ -884,10 +883,10 @@
       document.getElementById('input-materi').value = jurnal.materi;
       document.getElementById('input-deskripsi-kegiatan').value = jurnal.deskripsiKegiatan || "";
 
-      // Reset strategi checkbox
-      const checkboxes = document.getElementsByName('strategi');
-      checkboxes.forEach(cb => {
-        cb.checked = jurnal.strategi.includes(cb.value);
+      // Reset dan pilih strategi radio button
+      const radios = document.getElementsByName('strategi');
+      radios.forEach(rb => {
+        rb.checked = jurnal.strategi && jurnal.strategi.includes(rb.value);
       });
 
       // Data siswa & Absensi
@@ -1145,13 +1144,15 @@
       renderSource.forEach(j => {
         // Build Strategi Badges
         let stratBadges = "";
-        j.strategi.forEach(str => {
-          stratBadges += `
-            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-blue-50 text-blue-600 border border-blue-100 mr-1 mb-1 inline-block">
-              ${str}
-            </span>
-          `;
-        });
+        if (j.strategi) {
+          j.strategi.forEach(str => {
+            stratBadges += `
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-blue-50 text-blue-600 border border-blue-100 mr-1 mb-1 inline-block">
+                ${str}
+              </span>
+            `;
+          });
+        }
 
         // Build Absensi Status Badges
         let absensiBlock = "";
